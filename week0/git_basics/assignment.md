@@ -188,10 +188,10 @@ Resolve the conflict by following README §7: pick one answer (or write both), r
 
 ### Final checklist
 
-- [ ] Fork exists and `upstream` is set up
-- [ ] `my_work/about_me.md`, `my_work/dice.py` and `.gitignore` are on your fork's `main`
-- [ ] At least one PR **in your own fork** is merged
-- [ ] Your fork's `main` includes the mentors' latest commits
-- [ ] `_mine` copies of the Week 1 notebooks are committed
+- [x] Fork exists and `upstream` is set up
+- [x] `my_work/about_me.md`, `my_work/dice.py` and `.gitignore` are on your fork's `main`
+- [x] At least one PR **in your own fork** is merged
+- [x] Your fork's `main` includes the mentors' latest commits
+- [x] `_mine` copies of the Week 1 notebooks are committed
 - [ ] `my_work/git_log.txt` is committed
 - [ ] *(Bonus)* A merge conflict resolved and pushed
